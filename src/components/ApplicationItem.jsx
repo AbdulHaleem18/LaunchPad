@@ -1,4 +1,4 @@
-function ApplicationItem({ application }) {
+function ApplicationItem({ application, onDelete ,onEdit }) {
   const statusStyles = {
     Interview: 'bg-emerald-50 text-emerald-700',
     Applied: 'bg-blue-50 text-blue-700',
@@ -37,6 +37,20 @@ function ApplicationItem({ application }) {
       >
         {application.status}
       </span>
+
+      {/* Delete Button */}
+      <button
+        onClick={() => onDelete(application.id)}
+        className="rounded-lg px-3 py-2 text-xs font-medium text-red-600 transition hover:bg-red-50"
+      >
+        Delete
+      </button>
+        <button
+          onClick={() => onEdit(application)}
+          className="rounded-lg px-3 py-2 text-xs font-medium text-violet-600 transition hover:bg-violet-50"
+        >
+          Edit
+        </button>
 
     </div>
   )

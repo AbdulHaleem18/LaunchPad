@@ -20,4 +20,4 @@ function SectionHeader({ title, description, actionLabel }) {
   )
 }
 
-export default SectionHeader
+export default SectionHeader;
