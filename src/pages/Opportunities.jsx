@@ -91,7 +91,7 @@ function Opportunities() {
 
   return (
     <DashboardLayout>
-    <div className='p-8'>
+    <div className='p-3'>
 
       {/* Page Heading */}
       <div className="mb-8">

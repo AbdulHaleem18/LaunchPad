@@ -70,7 +70,7 @@ const finalApplications = filteredApplications.filter((app) => {
 
   return (
     <DashboardLayout>
-      <div className="p-8">
+      <div className="p-3">
 
         <Header />
 

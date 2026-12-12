@@ -5,9 +5,10 @@ function Sidebar() {
   const navigationItems = [
     { name: 'Dashboard', icon: '▦', path: '/' },
     { name: 'Opportunities', icon: '⌕', path: '/opportunities' },
-    { name: 'Applications', icon: '▤' },
-    { name: 'Preparation', icon: '✓' },
-    { name: 'My Skills', icon: '✧' },
+    { name: 'Applications', icon: '▤', path: '/applications' },
+    { name: 'Preparations', icon: '✓', path: '/preparations' },
+    { name: 'My Skills', icon: '✧', path: '/skills' },
+    { name: 'Profile', icon: '👤', path: '/profile' },
   ]
 
   return (
